@@ -77,7 +77,7 @@ I did [Science Olympiad](https://www.soinc.org/) with Island School in 2018/19 a
 
     .dropdowns {
       order: 1;
-      margin-top: -30px;
+      margin-top: 0;
       padding-top: 0;
     }
   }
