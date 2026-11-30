@@ -91,44 +91,44 @@ I did [Science Olympiad](https://www.soinc.org/) with Island School in 2018/19 a
 
 <div class="dropdowns"> 
 <details>
-  <summary><nobr>TritonSO (UCSD) Invitational (February 20, 2027)</nobr></summary>
+  <summary>TritonSO (UCSD) Invitational (February 20, 2027)</summary>
 <div style="margin-left:20px;">
 Circuit lab (tests not yet publicly available)
 </div>
 </details>
 <details>
-  <summary><nobr>DubSO (UW) Invitational (January 23, 2027)</nobr></summary>
+  <summary>DubSO (UW) Invitational (January 23, 2027)</summary>
 <div style="margin-left:20px;">
 Thermodynamics (tests not yet publicly available)<br>
 Quantum supremacy (tests not yet publicly available)
 </div>
 </details>
 <details>
-  <summary><nobr>GullSO Invitational (December 12, 2026)</nobr></summary>
+  <summary>GullSO Invitational (December 12, 2026)</summary>
 <div style="margin-left:20px;">
 Circuit lab (tests not yet publicly available)
 </div>
 </details>
 <details>
-  <summary><nobr>Mason Invitational (November 14, 2026)</nobr></summary>
+  <summary>Mason Invitational (November 14, 2026)</summary>
 <div style="margin-left:20px;">
 Circuit lab (tests not yet publicly available)
 </div>
 </details>
 <details>
-  <summary><nobr>Rickards Invitational (October 31, 2026)</nobr></summary>
+  <summary>Rickards Invitational (October 31, 2026)</summary>
 <div style="margin-left:20px;">
 Circuit lab (tests not yet publicly available)
 </div>
 </details>
 <details>
-  <summary><nobr>Los Angeles - Rio Hondo Regional (February 28, 2026)</nobr></summary>
+  <summary>Los Angeles - Rio Hondo Regional (February 28, 2026)</summary>
 <div style="margin-left:20px;">
     Circuit lab B and C (tests not publicly available)
 </div>
 </details>
 <details>
-  <summary><nobr>Kaiser Invitational (Jan 10, 2026)</nobr></summary>
+  <summary>Kaiser Invitational (Jan 10, 2026)</summary>
 <div style="margin-left:20px;">
   <a href="/scioly/kaiser2026/test.pdf">Materials science test</a><br>
   <a href="/scioly/kaiser2026/data%20sheet.pdf">Materials science data sheet (for lab)</a><br>
