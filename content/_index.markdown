@@ -113,6 +113,7 @@ Circuit lab (tests not yet publicly available)
   <summary>Mason Invitational (November 14, 2026)</summary>
 <div style="margin-left:20px;">
 Circuit lab (tests not yet publicly available)
+Won best event supervisor :)
 </div>
 </details>
 <details>
