@@ -37,7 +37,7 @@ footnotereturnlinkcontents = "↩"
 
 [params]
   description = "Website built with Hugo."
-  footer = "Email: [esquivelralphie@gmail.com](esquivelralphie@gmail.com) | [Github](https://github.com/rafffle) | [LinkedIn](https://www.linkedin.com/in/raphael-rm-esquivel/)"
+  footer = "Email: resquivel [at] hmc [dot] edu | [Github](https://github.com/rafffle) | [LinkedIn](https://www.linkedin.com/in/raphael-rm-esquivel/)"
 
 
 [markup]
