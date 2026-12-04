@@ -4,6 +4,12 @@ title: Talks and writing
 
 This is a collection of some of my expository papers, talk notes, and presentations. 
 
+### Chem 122 final project: Tuning optical properties of CsPbX<sub>3</sub> perovskite quantum dots via anion exchange
+
+For my chemistry lab class, my group made perovskite quantum dots. These crystals are only a few nanometers across, comparable to the material's exciton Bohr radius, so their size and their composition both set the energy of the light they emit. Swapping some of the bromide ions for chloride or iodide moves the top of the valence band, which is built largely from the halide's p orbitals. That widens or narrows the band gap and shifts the glow anywhere from blue to red. They glow brightly because their most common defects create only shallow states near the band edges, so electrons and holes recombine by emitting light instead of getting stuck in traps. The photo shows our samples under UV light. Poster [here](/writing/perovskites.pdf).
+
+<img src="/images/perovskites.jpg" alt="CsPbX3 perovskite quantum dots" style="width:100%; height:auto; display:block;">
+
 ### Custom FPGA architecture for kilometer-scale quantum position verification 
 <div style="float:right; text-align:center; margin-left:20px; margin-bottom:10px;">
 <img src="/images/qpv.jpeg" alt="specz" style="width:300px; display:block; ">
