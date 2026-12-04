@@ -13,7 +13,7 @@ I’m an undergraduate student in physics and mathematics at Harvey Mudd College
 
 Last summer, I worked with [Jason Gallicchio](https://www.hmc.edu/physics/faculty-staff/gallicchio/) at Harvey Mudd on quantum communication, focusing on an ultra-low-latency radio link, photonics, and FPGA hardware programming. During the academic year, I conducted undergraduate research in logarithmic Gromov–Witten theory with [Dagan Karp](https://www.math.hmc.edu/~dk/) at Harvey Mudd. I have also worked on geometric mechanics under the mentorship of [Sarah Widiasih Post](https://math.hawaii.edu/~sarah/) at the University of Hawaiʻi at Mānoa.
 
-Outside of my current research, my technical background includes nanomaterials, mechanical design, machining, and STEM education/pedagogy.
+Outside of my coursework and current research, my technical background includes nanomaterials, mechanical design, machining, and STEM education/pedagogy.
 
 I'm originally from Līhuʻe, Hawaiʻi. I started my undergrad at **Harvey Mudd** in Fall 2025. Before that, I took some undergraduate physics classes from **Arizona State University** in 11th grade, before graduating a year early from **'Iolani School**. A CV is available in [English](/cv/english.pdf) or [French](/cv/francais.pdf). A full list of major coursework is available [here](/cv/coursework.pdf).
 
