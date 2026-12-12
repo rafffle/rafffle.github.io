@@ -27,7 +27,10 @@ I'm originally from Līhuʻe, Hawaiʻi. I started my undergrad at **Harvey Mudd*
       <p>These are some notes I’ve taken while learning physics and math.</p>
     <ul style="margin-top:0;">
       <li>
-      <a href="notes/ag.pdf">Algebraic geometry (messy and unupdated)</a>
+      <a href="notes/ag.pdf">Algebraic geometry</a>
+      </li>
+      <li>
+      <a href="notes/em.pdf">Electromagnetism</a>
       </li>
       <li>
       <a href="notes/gr.pdf">General relativity</a>
